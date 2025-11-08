@@ -7,7 +7,7 @@ A Python + Selenium script that scrapes product data (Item Name, MRP, MOP, Date)
 - ✅ **Dynamic Scrolling**: Automatically scrolls to load all products
 - ✅ **Multi-Platform Support**: Works with Swiggy, Zepto, and Instamart
 - ✅ **Data Extraction**: Extracts Item Name, MRP (Maximum Retail Price), MOP (Maximum Order Price), and Date
-- ✅ **Multiple Output Formats**: Saves data to CSV and JSON
+- ✅ **Multiple Output Formats**: Saves data to CSV, JSON, and Excel
 - ✅ **Error Handling**: Robust error handling and logging
 - ✅ **Auto-Detection**: Automatically detects platform from URL
 
@@ -47,6 +47,12 @@ scraper.save_to_csv(items, 'output.csv')
 
 # Save to JSON
 scraper.save_to_json(items, 'output.json')
+
+# Save to Excel
+scraper.save_to_excel(items, 'output.xlsx')
+
+# Print table preview
+scraper.print_table(items)
 
 # Close browser
 scraper.close()
